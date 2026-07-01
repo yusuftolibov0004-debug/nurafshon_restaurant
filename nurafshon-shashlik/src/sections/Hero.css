@@ -1,0 +1,48 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 20px;
+  background: radial-gradient(circle at 50% 30%, #2A2018, #15100D 70%);
+  overflow: hidden;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(2.5rem, 8vw, 5.5rem);
+  font-weight: 800;
+  color: #F3E9D8;
+  letter-spacing: 0.02em;
+}
+
+.hero p {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  color: #9A8C7C;
+  max-width: 40ch;
+  font-family: 'Manrope', sans-serif;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero button {
+  margin-top: 36px;
+  padding: 16px 32px;
+  border: none;
+  border-radius: 999px;
+  background: #E8602C;
+  color: #15100D;
+  font-weight: 700;
+  font-size: 1rem;
+  font-family: 'Manrope', sans-serif;
+  cursor: pointer;
+}

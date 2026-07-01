@@ -1,0 +1,125 @@
+.menu {
+  padding: 110px 20px;
+}
+
+.menu-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.menu-head {
+  max-width: 640px;
+  margin-bottom: 56px;
+}
+
+.menu-eyebrow {
+  font-family: 'Manrope', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #d4a24c;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.menu-eyebrow::before {
+  content: '';
+  width: 28px;
+  height: 1px;
+  background: #d4a24c;
+}
+
+.menu-head h2 {
+  font-family: 'Unbounded', sans-serif;
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  font-weight: 700;
+  color: #f3e9d8;
+}
+
+.menu-head p {
+  font-family: 'Manrope', sans-serif;
+  margin-top: 18px;
+  color: #9a8c7c;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.menu-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+}
+
+.menu-tab {
+  font-family: 'Manrope', sans-serif;
+  padding: 11px 22px;
+  border-radius: 999px;
+  border: 1px solid rgba(243, 233, 216, 0.1);
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: #9a8c7c;
+  cursor: pointer;
+  background: transparent;
+  transition: all 0.2s ease;
+}
+
+.menu-tab.active,
+.menu-tab:hover {
+  border-color: #e8602c;
+  color: #f3e9d8;
+  background: rgba(232, 96, 44, 0.1);
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 56px;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 22px 0;
+  border-bottom: 1px dashed rgba(243, 233, 216, 0.1);
+}
+
+.menu-item-name {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: #f3e9d8;
+}
+
+.menu-item-desc {
+  font-family: 'Manrope', sans-serif;
+  font-size: 0.88rem;
+  color: #9a8c7c;
+  margin-top: 6px;
+  line-height: 1.5;
+}
+
+.menu-item-price {
+  font-family: 'Unbounded', sans-serif;
+  font-weight: 700;
+  color: #d4a24c;
+  white-space: nowrap;
+  font-size: 1.02rem;
+}
+
+.menu-note {
+  font-family: 'Manrope', sans-serif;
+  margin-top: 36px;
+  font-size: 0.85rem;
+  color: #9a8c7c;
+}
+
+@media (max-width: 760px) {
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+}
